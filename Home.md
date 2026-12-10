@@ -1,5 +1,8 @@
 # Radiolaria OS
 
+[Verify the Workspace evidence on Linux](https://github.com/AAkhtanin/hedgehog-os/wiki/verify-workspace-linux) · [About Radiolaria](https://radiolaria.dev/about/)
+
+
 ## Cooperative agents and continuing work
 
 **Computing, assembled around intent.**
@@ -12,7 +15,7 @@ Radiolaria gives these activities a common organization: participants perform bo
 
 **The central question is practical: what can the next participant use, what work should happen next, and who can authorize its consequences?**
 
-[Source repository](https://gitlab.com/radiolaria/radiolaria-os) · [Reference release and eight original downloads](https://gitlab.com/radiolaria/radiolaria-os/-/releases/radiolaria-os-reference-g6b6f-v01) · [Project website](https://radiolaria.dev/) · [Read with an LLM](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/reader/START_HERE.md) · [Document link index](https://radiolaria.dev/downloads/source-links/)
+[Source repository](https://github.com/AAkhtanin/hedgehog-os) · [Reference release and eight original downloads](https://github.com/AAkhtanin/hedgehog-os/releases/tag/radiolaria-os-reference-g6b6f-v01) · [Project website](https://radiolaria.dev/) · [Read with an LLM](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/reader/START_HERE.md) · [Document link index](https://radiolaria.dev/downloads/source-links/)
 
 _Documentation edition: 11 November 2026. This page explains implemented mechanisms and recorded demonstrations. The evidence links identify their source versions; this documentation edition does not represent a new execution campaign._
 
@@ -54,7 +57,7 @@ Three real Gemini 2.5 Flash proposals—EXACT, SHIFT and VERIFY—were collected
 
 **Why this matters:** the team can build on the venue's computation while both participants retain their own decision boundaries. Search permission, an offer, consent and an executed booking have distinct roles in the exchange.
 
-Inspect the [business requirements](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/WHAT_TO_BUILD.md), [recorded story](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/dossiers/F.md), [actual model request](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/source/g54d1/LIVE/prepare_01/provider_shift/request_body.json), [returned model text](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/source/g54d1/LIVE/prepare_01/provider_shift/completed_turn.json) and [consumption record](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/source/g54d1/LIVE/consumption_verified.json).
+Inspect the [business requirements](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/WHAT_TO_BUILD.md), [recorded story](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/dossiers/F.md), [actual model request](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/source/g54d1/LIVE/prepare_01/provider_shift/request_body.json), [returned model text](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/source/g54d1/LIVE/prepare_01/provider_shift/completed_turn.json) and [consumption record](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/source/g54d1/LIVE/consumption_verified.json).
 
 ### What travels between the agents
 
@@ -70,7 +73,7 @@ The receiver authenticates the status response and separately checks that the so
 
 Transport APIs carry these objects. The additional contract concerns their meaning, provenance, current applicability and consumption.
 
-Sources: [shared evidence contract](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/SHARED_EVIDENCE_CONTRACT.md), [source status checks](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/hedgehog/external_drs/gate5_contracts_v01.py), [Football consumer implementation](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/hedgehog/domains/football_pitch_booking/pack_v01/candidate_domain/run.py).
+Sources: [shared evidence contract](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/SHARED_EVIDENCE_CONTRACT.md), [source status checks](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/hedgehog/external_drs/gate5_contracts_v01.py), [Football consumer implementation](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/hedgehog/domains/football_pitch_booking/pack_v01/candidate_domain/run.py).
 
 ## How the runtime organizes work
 
@@ -94,7 +97,7 @@ A participant can represent a person, organization or resource owner. Its local 
 
 These are responsibilities. A model product may serve more than one computational role. The number of model calls does not determine the number of independent owners.
 
-The current architecture uses a locally materialized `RuntimeExecutionTopology`. Older files retain earlier terminology and historical designs; the [document authority index](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/specs/document_authority_index_v01.json) and [architecture lock](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/specs/current_architecture_lock_v01.md) identify the current reading order.
+The current architecture uses a locally materialized `RuntimeExecutionTopology`. Older files retain earlier terminology and historical designs; the [document authority index](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/specs/document_authority_index_v01.json) and [architecture lock](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/specs/current_architecture_lock_v01.md) identify the current reading order.
 
 ### Composition with explicit dependencies
 
@@ -121,7 +124,7 @@ flowchart TD
 
 _Conceptual relationship map. It describes the common organization; the linked demonstrations retain their separate execution histories._
 
-The implementation binds [Work dependencies and actual result consumption](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/work_composition_v01.py), validates [semantic contributions](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/semantic_work_v01.py) and enforces the [effect boundary](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/effect_firewall_v01.py).
+The implementation binds [Work dependencies and actual result consumption](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/work_composition_v01.py), validates [semantic contributions](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/semantic_work_v01.py) and enforces the [effect boundary](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/effect_firewall_v01.py).
 
 ### Cooperation across owners
 
@@ -131,7 +134,7 @@ There is no superior Root that turns every participant's decision into its own p
 
 This distinction is useful for ordinary business cooperation. The customer can express consent, the airline can hold an offer, and the bank can evaluate its own payment action. A transaction identifier and explicit artifact bindings connect the records while their responsibilities remain distinct.
 
-Sources: [ownership and geometry](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/chapters/02_geometry.md), [MultiRoot implementation](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/multiroot_v01.py), [Airline receipt binding](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/domains/airline/ticket_purchase_corridor_v01.py).
+Sources: [ownership and geometry](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/chapters/02_geometry.md), [MultiRoot implementation](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/multiroot_v01.py), [Airline receipt binding](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/domains/airline/ticket_purchase_corridor_v01.py).
 
 ## One task and several lifetimes
 
@@ -157,7 +160,7 @@ Continuation can mean several different things:
 - Reading an existing receipt instead of repeating an effect.
 - Recovering persisted history and checking its present eligibility after restart.
 
-The evidence for each form is identified separately in the cases below. The [time and memory chapter](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/chapters/03_time_memory.md), [temporal query schema](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/schemas/temporal_query.schema.json) and [memory resolution implementation](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/drs_memory_resolution_v01.py) explain the common objects and checks.
+The evidence for each form is identified separately in the cases below. The [time and memory chapter](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/chapters/03_time_memory.md), [temporal query schema](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/schemas/temporal_query.schema.json) and [memory resolution implementation](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/drs_memory_resolution_v01.py) explain the common objects and checks.
 
 ## Memory that remains useful as conditions change
 
@@ -169,7 +172,7 @@ In the bounded reuse paths, current local review determines whether information 
 
 This distinction gives memory a productive role: the system can preserve completed work and spend new computation where conditions actually changed. Recorded outcomes can also inform later investigation and allocation, as described in [experience and computation](#experience-changes-investigation-and-computation).
 
-Sources: [DRS semantic addresses](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/drs_semantic_address_v01.py), [memory resolution](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/drs_memory_resolution_v01.py), [common Action and composition contract](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/docs/common_action_and_dynamic_composition_contract_v01.md).
+Sources: [DRS semantic addresses](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/drs_semantic_address_v01.py), [memory resolution](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/drs_memory_resolution_v01.py), [common Action and composition contract](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/docs/common_action_and_dynamic_composition_contract_v01.md).
 
 ## Landslide Sentinel: reasoning changes the investigation
 
@@ -212,7 +215,7 @@ Sentinel joins adaptive investigation, actual result consumption, selective cont
 
 The physical site, sensor environment and consequential actions in these profiles are synthetic or local mocks. The named live Gemini lane uses real cloud calls; it does not demonstrate an offline installation of Gemini. A separate local-algorithms-only continuation uses no model. Physical warning-system certification is outside the demonstrated scope.
 
-Start with the [Sentinel overview](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/landslide_sentinel_v01/README.md). Inspect the [technical appendix](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/landslide_sentinel_v01/technical_appendix_v01.md), [claim-to-evidence map](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/landslide_sentinel_v01/claim_evidence_map_v01.json), [diagnostic implementation](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/domains/landslide_sentinel/contracts_v01.py) and [monitoring runtime](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/domains/landslide_sentinel/monitoring_runtime_v01.py).
+Start with the [Sentinel overview](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/landslide_sentinel_v01/README.md). Inspect the [technical appendix](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/landslide_sentinel_v01/technical_appendix_v01.md), [claim-to-evidence map](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/landslide_sentinel_v01/claim_evidence_map_v01.json), [diagnostic implementation](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/domains/landslide_sentinel/contracts_v01.py) and [monitoring runtime](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/domains/landslide_sentinel/monitoring_runtime_v01.py).
 
 ## Testflix: a purchase becomes an ongoing service
 
@@ -238,7 +241,7 @@ This is valuable evidence about the limits of semantic interpretation. The imple
 
 **Why this matters:** payment, entitlement, session, device permission and memory can have different lifetimes while the service remains a coherent activity for the user.
 
-Inspect [the actual ad-free selection](https://gitlab.com/radiolaria/radiolaria-os/-/blob/b4aa8b7d39ccf71ec5122e0b02053481171cda9f/docs/showcase/testflix_v11/evidence/sources/v10/live_captures/response_04.json), [the separate disagreement](https://gitlab.com/radiolaria/radiolaria-os/-/blob/b4aa8b7d39ccf71ec5122e0b02053481171cda9f/docs/showcase/testflix_v11/evidence/sources/v10/live_captures/response_13.json), [semantic checks](https://gitlab.com/radiolaria/radiolaria-os/-/blob/e42d37fa98dfec7110b8cf75b1aceaa614f461be/hedgehog/domains/testflix/semantic_roles_v01.py), [the owner chain](https://gitlab.com/radiolaria/radiolaria-os/-/blob/e42d37fa98dfec7110b8cf75b1aceaa614f461be/hedgehog/domains/testflix/evidence_v01.py), [main story](https://gitlab.com/radiolaria/radiolaria-os/-/blob/b4aa8b7d39ccf71ec5122e0b02053481171cda9f/docs/showcase/testflix_v11/evidence/sources/v09/live_main_02/story/result.json) and [expiry control](https://gitlab.com/radiolaria/radiolaria-os/-/blob/b4aa8b7d39ccf71ec5122e0b02053481171cda9f/docs/showcase/testflix_v11/evidence/sources/v09/bank_story_06/tests/actual_T3/P05_boundary.json).
+Inspect [the actual ad-free selection](https://github.com/AAkhtanin/hedgehog-os/blob/b4aa8b7d39ccf71ec5122e0b02053481171cda9f/docs/showcase/testflix_v11/evidence/sources/v10/live_captures/response_04.json), [the separate disagreement](https://github.com/AAkhtanin/hedgehog-os/blob/b4aa8b7d39ccf71ec5122e0b02053481171cda9f/docs/showcase/testflix_v11/evidence/sources/v10/live_captures/response_13.json), [semantic checks](https://github.com/AAkhtanin/hedgehog-os/blob/e42d37fa98dfec7110b8cf75b1aceaa614f461be/hedgehog/domains/testflix/semantic_roles_v01.py), [the owner chain](https://github.com/AAkhtanin/hedgehog-os/blob/e42d37fa98dfec7110b8cf75b1aceaa614f461be/hedgehog/domains/testflix/evidence_v01.py), [main story](https://github.com/AAkhtanin/hedgehog-os/blob/b4aa8b7d39ccf71ec5122e0b02053481171cda9f/docs/showcase/testflix_v11/evidence/sources/v09/live_main_02/story/result.json) and [expiry control](https://github.com/AAkhtanin/hedgehog-os/blob/b4aa8b7d39ccf71ec5122e0b02053481171cda9f/docs/showcase/testflix_v11/evidence/sources/v09/bank_story_06/tests/actual_T3/P05_boundary.json).
 
 ## Airline: computation across three owners
 
@@ -256,7 +259,7 @@ Roles receive bounded views and references in place of raw passport or payment c
 
 These are recorded real model contributions with controlled business endpoints and mock payment or ticket effects. The profile does not establish live airline or bank integration.
 
-Inspect the [twelve-role report](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/docs/evidence/two_domain_all_real_sealed_evidence_program_v01/airline/airline_safe_execution_report_attempt_04_v01.json), [typed causal inputs and accepted outputs](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/docs/evidence/two_domain_all_real_sealed_evidence_program_v01/airline/airline_sealed_package_v01/evidence/03-airline-a2-typed-context-v01.json), [decision-to-hold implementation](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/domains/airline/semantic_to_contract_causal_runtime_v01.py) and [receipt binding](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/domains/airline/ticket_purchase_corridor_v01.py). In the typed context, the relevant section is `/ledger_source_projection/source_bundle/causal_report`.
+Inspect the [twelve-role report](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/docs/evidence/two_domain_all_real_sealed_evidence_program_v01/airline/airline_safe_execution_report_attempt_04_v01.json), [typed causal inputs and accepted outputs](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/docs/evidence/two_domain_all_real_sealed_evidence_program_v01/airline/airline_sealed_package_v01/evidence/03-airline-a2-typed-context-v01.json), [decision-to-hold implementation](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/domains/airline/semantic_to_contract_causal_runtime_v01.py) and [receipt binding](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/domains/airline/ticket_purchase_corridor_v01.py). In the typed context, the relevant section is `/ledger_source_projection/source_bundle/causal_report`.
 
 ## Supplier: useful progress with a partial outcome
 
@@ -268,7 +271,7 @@ The value is precise partial progress. A valid local step can complete without r
 
 This is a useful case for multi-party workflows, exception handling and audit reconstruction: identify which obligations were satisfied, which remain open, and which resources each decision could affect.
 
-Inspect the [two-domain overview](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/two_domain_master_v01/README.md) and [Supplier recorded evidence index](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/evidence/two_domain_all_real_sealed_evidence_program_v01/supplier_water_filter/supplier_safe_evidence_index_v01.json).
+Inspect the [two-domain overview](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/two_domain_master_v01/README.md) and [Supplier recorded evidence index](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/evidence/two_domain_all_real_sealed_evidence_program_v01/supplier_water_filter/supplier_safe_evidence_index_v01.json).
 
 ## Ephemeral Workspace: assemble a temporary computer
 
@@ -282,7 +285,7 @@ Session closure and cleanup also have recorded outcomes. A temporary workspace c
 
 The devices are modeled by local services in the principal controlled run. Earlier live or captured material and separate security probes have their own provenance. The example does not establish arbitrary hardware discovery or a general-purpose operating-system sandbox.
 
-Inspect the [workspace overview and reading route](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/ephemeral_workspace_v01/README.md), [evidence scope](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/ephemeral_workspace_v01/EVIDENCE.md) and [source index](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/ephemeral_workspace_v01/source_index_v01.json).
+Inspect the [workspace overview and reading route](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/ephemeral_workspace_v01/README.md), [evidence scope](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/ephemeral_workspace_v01/EVIDENCE.md) and [source index](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/ephemeral_workspace_v01/source_index_v01.json).
 
 ## Wedding: a task continues through a quantum wait
 
@@ -311,7 +314,7 @@ The useful distinction is between the lasting intention, an external computation
 
 This case establishes traceable use of actual quantum measurements in a bounded task. It does not establish quantum speedup, superiority over classical optimization, or a general performance result.
 
-Inspect the [Wedding overview](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/wedding_seating_v01/README.md), [technical appendix](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/wedding_seating_v01/technical_appendix_v01.md), [source map](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/wedding_seating_v01/evidence/SOURCE_MAP.json) and [selected source reader](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/wedding_seating_v01/WEDDING_LLM_READER_V01.xml). The published capsule distinguishes its original model captures, accepted semantic episodes, quantum tasks and verification routes.
+Inspect the [Wedding overview](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/wedding_seating_v01/README.md), [technical appendix](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/wedding_seating_v01/technical_appendix_v01.md), [source map](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/wedding_seating_v01/evidence/SOURCE_MAP.json) and [selected source reader](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/wedding_seating_v01/WEDDING_LLM_READER_V01.xml). The published capsule distinguishes its original model captures, accepted semantic episodes, quantum tasks and verification routes.
 
 ## Experience changes investigation and computation
 
@@ -340,7 +343,7 @@ These comparisons concern preparation and performed checks. They do not execute 
 
 **Why this matters:** adaptation can be described in terms of changed computation and preserved constraints. It can be examined without claiming model retraining or relying only on a changed explanation.
 
-Inspect [Gate 3 outcome feedback](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate3_closure_v01/README.md), [Gate 3 claim map](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate3_closure_v01/CLAIM_TO_EVIDENCE.json), [Gate 4 comparisons](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate4_reference_v01/README.md) and [Gate 4 verification scope](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate4_reference_v01/VERIFICATION.md).
+Inspect [Gate 3 outcome feedback](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate3_closure_v01/README.md), [Gate 3 claim map](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate3_closure_v01/CLAIM_TO_EVIDENCE.json), [Gate 4 comparisons](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate4_reference_v01/README.md) and [Gate 4 verification scope](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate4_reference_v01/VERIFICATION.md).
 
 ## Controlled growth: a new domain under the same contract
 
@@ -352,19 +355,19 @@ The evidence includes initial inputs, tool exchanges, corrections and final exam
 
 The authoring session uses a restricted external broker. Examination uses the declared runtime and reference conditions. The published kit distinguishes trusted runners and finite execution profiles from stronger arbitrary-code isolation claims.
 
-Inspect the [authoring start page](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/START_HERE.md), [HOW rules](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/HOW_TO_BUILD.md), [WHAT requirements](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/WHAT_TO_BUILD.md), [authoring history](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/dossiers/A.md), [final native result](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/source/g54d1/FINAL_RESULT.json) and [execution contract](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/EXECUTION_CONTRACT.md).
+Inspect the [authoring start page](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/START_HERE.md), [HOW rules](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/HOW_TO_BUILD.md), [WHAT requirements](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/WHAT_TO_BUILD.md), [authoring history](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/dossiers/A.md), [final native result](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/source/g54d1/FINAL_RESULT.json) and [execution contract](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/EXECUTION_CONTRACT.md).
 
 ### Radik and the application path
 
 **Radik** is a separate application project built on the reference kernel. It explores continuing practical work with qualified memory, temporal conditions, local ownership and bounded capability use.
 
-Its public GitLab publication is a **source-only snapshot**, with a separate WIP branch. It is not a mirror of its complete former GitHub history. The public `main` provides the publication explanation; the WIP branch carries the published development snapshot.
+The November GitLab publication was a source-only snapshot with a separate WIP branch. GitHub now hosts the current Radik documentation, releases and Wiki. The WIP branch still identifies that earlier development snapshot.
 
 Stage08 remains work in progress and is not presented here as an accepted, completed production system. Earlier accepted stages and later local development records have different scopes. A claim about one recorded restart or capability passage must retain its own source and acceptance status.
 
 Radiolaria OS and Radik should therefore be read together with a clear distinction: the former supplies the published kernel reference and demonstrations; the latter is an application under continuing development.
 
-Open [Radik on GitLab](https://gitlab.com/radiolaria/radik) and its [published WIP source branch](https://gitlab.com/radiolaria/radik/-/tree/wip/stage08-resume0195-20261109). Historical Radik commit links are not automatically equivalent to paths in this source-only publication.
+Open [Radik on GitHub](https://github.com/AAkhtanin/radiolaria-radik) and its [published WIP source branch](https://github.com/AAkhtanin/radiolaria-radik/tree/wip/stage08-resume0195-20261109). Historical Radik commit links are not automatically equivalent to paths in this source-only publication.
 
 ## The execution boundary
 
@@ -399,7 +402,7 @@ This is a claim about the implemented lifecycle and its tested boundaries. The r
 
 These distinctions help readers place identity, authorization, provenance and audit evidence at the correct points in the process. Domain policies, correct implementations and operational controls remain necessary.
 
-Sources: [architecture action law](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/specs/current_architecture_lock_v01.md), [Effect Firewall](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/effect_firewall_v01.py), [Root decisions](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/root_decision_v01.py), [integrity replay](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/integrity_replay_v01.py), [signer isolation](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/root_signer_isolation_v01.py) and [focused effect tests](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/tests/test_effect_firewall_v01.py).
+Sources: [architecture action law](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/specs/current_architecture_lock_v01.md), [Effect Firewall](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/effect_firewall_v01.py), [Root decisions](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/root_decision_v01.py), [integrity replay](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/integrity_replay_v01.py), [signer isolation](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/hedgehog/kernel/root_signer_isolation_v01.py) and [focused effect tests](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/tests/test_effect_firewall_v01.py).
 
 ## Questions for agent interoperability and security work
 
@@ -425,12 +428,12 @@ The numbered Gates organize the engineering programme and its acceptance history
 
 | Engineering area | What it contributes to the reference | Reading entry |
 |------------------|--------------------------------------|---------------|
-| **Gate 1** | The domain-neutral kernel basis: roles, typed artifacts, local decisions and execution boundaries. | [Kernel preflight and architecture](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/docs/domain_neutral_reference_kernel_gate1_preflight_v01.md) |
-| **Gate 2** | Action lifecycle, temporal qualification, composition and selective continuation in bounded domains. | [Whole Gate 2 checkpoint](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/docs/consolidated_gate2_gauntlet_g2_f_checkpoint_v01.md) |
-| **Gate 3** | Outcome history that can influence current investigation and review. | [Gate 3 closure](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate3_closure_v01/README.md) |
-| **Gate 4** | The accepted reduced scope for strategy comparisons and allocation of performed work. | [Gate 4 reference](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate4_reference_v01/README.md) |
-| **Gate 5** | External evidence exchange and controlled domain authoring, including Football. | [Gate 5 reference](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/README.md) |
-| **Gate 6 reference publication** | A finite, versioned reading and verification package that binds the declared cases and evidence. | [Technical reference entry](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate6_reference_v01/README.md) |
+| **Gate 1** | The domain-neutral kernel basis: roles, typed artifacts, local decisions and execution boundaries. | [Kernel preflight and architecture](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/docs/domain_neutral_reference_kernel_gate1_preflight_v01.md) |
+| **Gate 2** | Action lifecycle, temporal qualification, composition and selective continuation in bounded domains. | [Whole Gate 2 checkpoint](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/docs/consolidated_gate2_gauntlet_g2_f_checkpoint_v01.md) |
+| **Gate 3** | Outcome history that can influence current investigation and review. | [Gate 3 closure](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate3_closure_v01/README.md) |
+| **Gate 4** | The accepted reduced scope for strategy comparisons and allocation of performed work. | [Gate 4 reference](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate4_reference_v01/README.md) |
+| **Gate 5** | External evidence exchange and controlled domain authoring, including Football. | [Gate 5 reference](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/README.md) |
+| **Gate 6 reference publication** | A finite, versioned reading and verification package that binds the declared cases and evidence. | [Technical reference entry](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate6_reference_v01/README.md) |
 
 Historical checkpoints preserve labels such as `PENDING` and `INCOMPLETE`. Read each label with its named commit, scope and later acceptance record. A later documentation publication does not rewrite the earlier execution history or complete deferred work.
 
@@ -451,13 +454,13 @@ Recorded model captures, native Work results, mock effects, live hardware return
 
 ### A source route that does not require a live provider
 
-1. Read the [architecture lock](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/specs/current_architecture_lock_v01.md) and [technical reference](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate6_reference_v01/TECHNICAL_REFERENCE.md).
+1. Read the [architecture lock](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/specs/current_architecture_lock_v01.md) and [technical reference](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate6_reference_v01/TECHNICAL_REFERENCE.md).
 2. Select one case and open its evidence map or source index.
 3. Trace one result from its input through its actual consumer to the relevant local decision.
 4. Read the case's verification guide before choosing a command. Check the source version, dependencies and required external anchor.
 5. Record what the check establishes and which behaviors it does not execute.
 
-For stored evidence, use the documented [Wedding verification route](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/wedding_seating_v01/README.md), [Workspace evidence route](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/ephemeral_workspace_v01/EVIDENCE.md), [Sentinel replay route](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/landslide_sentinel_v01/README.md) or [Gate 4 verification guide](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate4_reference_v01/VERIFICATION.md). Some routes inspect safe derivatives rather than replaying the complete original native graph. Where a verifier reports `UNSUPPORTED_NATIVE_SCHEMA`, retain that classification.
+For stored evidence, use the documented [Wedding verification route](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/wedding_seating_v01/README.md), [Workspace evidence route](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/ephemeral_workspace_v01/EVIDENCE.md), [Sentinel replay route](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/landslide_sentinel_v01/README.md) or [Gate 4 verification guide](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate4_reference_v01/VERIFICATION.md). Some routes inspect safe derivatives rather than replaying the complete original native graph. Where a verifier reports `UNSUPPORTED_NATIVE_SCHEMA`, retain that classification.
 
 ### Publication versions
 
@@ -477,9 +480,9 @@ A reader still needs to establish trust in the source of an expected hash. A pac
 
 ## Read the project with an LLM
 
-The reference includes deliberate reading routes for a person working with an LLM assistant. Start with the explanatory `READ_RADIOLARIA.xml`, available from the [reference release](https://gitlab.com/radiolaria/radiolaria-os/-/releases/radiolaria-os-reference-g6b6f-v01). It is about 1.49 MB and covers selected architecture and inspectable evidence.
+The reference includes deliberate reading routes for a person working with an LLM assistant. Start with the explanatory `READ_RADIOLARIA.xml`, available from the [reference release](https://github.com/AAkhtanin/hedgehog-os/releases/tag/radiolaria-os-reference-g6b6f-v01). It is about 1.49 MB and covers selected architecture and inspectable evidence.
 
-The full source ZIP is about 339 MB, and the full source XML is about 808 MB. Those larger exports support indexed, tool-assisted inspection. Their size does not imply that an assistant can hold the entire project in one context window. The [download guide](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/release/DOWNLOADS.md) explains the declared snapshot and layout.
+The full source ZIP is about 339 MB, and the full source XML is about 808 MB. Those larger exports support indexed, tool-assisted inspection. Their size does not imply that an assistant can hold the entire project in one context window. The [download guide](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/release/DOWNLOADS.md) explains the declared snapshot and layout.
 
 For a focused review, give the assistant a concrete question and ask it to trace one causal chain. The following reading instruction can be used as a starting point:
 
@@ -495,7 +498,7 @@ Useful questions include:
 - Does a replay check stored evidence, or execute new native work?
 - What would falsify the claim made for this particular case?
 
-The [online reading route](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/reader/START_HERE.md) and [document source-link index](https://radiolaria.dev/downloads/source-links/) provide additional navigation. Historical documents keep their original links; the index supplies the corresponding verified GitLab routes where available.
+The [online reading route](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/reader/START_HERE.md) and [document source-link index](https://radiolaria.dev/downloads/source-links/) provide additional navigation. Historical documents keep their original links; the index supplies the corresponding verified GitLab routes where available.
 
 ## Building on the kernel
 
@@ -514,7 +517,7 @@ A bounded application begins by identifying its practical activity and the owner
 | Memory | What can be retained, and what must be checked again before reuse? |
 | Verification | Which positive outcome, refusal and continuation demonstrate the intended relationship? |
 
-Use the [common Action and composition contract](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/docs/common_action_and_dynamic_composition_contract_v01.md), [technical reference](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate6_reference_v01/TECHNICAL_REFERENCE.md), [implementation routes](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/release/IMPLEMENTATION_ROUTES.md) and [neutral Authoring Kit](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/START_HERE.md) as the engineering entry.
+Use the [common Action and composition contract](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/docs/common_action_and_dynamic_composition_contract_v01.md), [technical reference](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate6_reference_v01/TECHNICAL_REFERENCE.md), [implementation routes](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/release/IMPLEMENTATION_ROUTES.md) and [neutral Authoring Kit](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/START_HERE.md) as the engineering entry.
 
 A new domain still needs its own contracts, validators, adapters, review and operational safeguards. The existing cases give inspectable patterns for that work. They do not establish zero integration cost or automatic acceptance of an arbitrary generated program.
 
@@ -538,13 +541,13 @@ A new domain still needs its own contracts, validators, adapters, review and ope
 | **Source admission** | Review and acceptance of a particular implementation or component under its declared contract. |
 | **Uncertain outcome** | A started operation whose external effect cannot be established from the available response. |
 
-Definitions should be read with the [architecture lock](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/specs/current_architecture_lock_v01.md), [artifact vocabulary](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/docs/artifact_type_mapping_runtime_vocabulary_v01.md) and [reference entities](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/atlas/ENTITIES.md). The implementation's current contract takes precedence over an informal summary.
+Definitions should be read with the [architecture lock](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/specs/current_architecture_lock_v01.md), [artifact vocabulary](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/docs/artifact_type_mapping_runtime_vocabulary_v01.md) and [reference entities](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/atlas/ENTITIES.md). The implementation's current contract takes precedence over an informal summary.
 
 ## Project, licensing and constructive review
 
 Radiolaria OS is an independent project by **Akhtanin Andrii**. The published reference explains its implementation, demonstrations, evidence and limits. Radik is maintained as a separate application project.
 
-The repository code is **AGPL-3.0-only** under its [LICENSE](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/LICENSE). Alternative commercial terms require a separate written agreement as described in [COMMERCIAL-LICENSING.md](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/COMMERCIAL-LICENSING.md). Existing explanatory publications and assets have their own scope in [Rights and Attribution](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/RIGHTS.md); the mixed source and evidence archives do not receive a blanket documentation license.
+The repository code is **AGPL-3.0-only** under its [LICENSE](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/LICENSE). Alternative commercial terms require a separate written agreement as described in [COMMERCIAL-LICENSING.md](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/COMMERCIAL-LICENSING.md). Existing explanatory publications and assets have their own scope in [Rights and Attribution](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/RIGHTS.md); the mixed source and evidence archives do not receive a blanket documentation license.
 
 For a useful technical review, identify a concrete claim, the exact source version and the observation that supports or contradicts it. A minimal counterexample, a missing consumer link or a reproducible difference between expected and observed behavior is especially valuable. Written, asynchronous discussion can begin with one such case and expand from there.
 
@@ -554,9 +557,9 @@ The project's central contribution is available for that examination: **models c
 
 ### Primary reading shelf
 
-- **Architecture:** [architecture lock](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/specs/current_architecture_lock_v01.md), [authority index](https://gitlab.com/radiolaria/radiolaria-os/-/blob/62716374021e273b46878a824af39c1a94593cd7/specs/document_authority_index_v01.json), [whitepaper](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/WHITEPAPER.md), [Geometry Atlas](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/atlas/OVERVIEW.md).
-- **Concrete interactions:** [Football](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/dossiers/F.md), [Testflix](https://gitlab.com/radiolaria/radiolaria-os/-/blob/b4aa8b7d39ccf71ec5122e0b02053481171cda9f/docs/showcase/testflix_v11/README.md), [Airline and Supplier](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/two_domain_master_v01/README.md).
-- **Continuing work:** [Landslide Sentinel](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/landslide_sentinel_v01/README.md), [Ephemeral Workspace](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/ephemeral_workspace_v01/README.md), [Wedding and Rigetti](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/wedding_seating_v01/README.md).
-- **Adaptation and authoring:** [Gate 3](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate3_closure_v01/README.md), [Gate 4](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate4_reference_v01/README.md), [Gate 5](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/README.md), [Authoring Kit](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/START_HERE.md).
-- **Inspection:** [finite reference](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate6_reference_v01/README.md), [source reader](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/reader/READ_RADIOLARIA.xml), [original downloads](https://gitlab.com/radiolaria/radiolaria-os/-/releases/radiolaria-os-reference-g6b6f-v01), [source-link index](https://radiolaria.dev/downloads/source-links/).
-- **Application development:** [Radik publication](https://gitlab.com/radiolaria/radik), [Radik WIP branch](https://gitlab.com/radiolaria/radik/-/tree/wip/stage08-resume0195-20261109).
+- **Architecture:** [architecture lock](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/specs/current_architecture_lock_v01.md), [authority index](https://github.com/AAkhtanin/hedgehog-os/blob/62716374021e273b46878a824af39c1a94593cd7/specs/document_authority_index_v01.json), [whitepaper](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/WHITEPAPER.md), [Geometry Atlas](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/atlas/OVERVIEW.md).
+- **Concrete interactions:** [Football](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/dossiers/F.md), [Testflix](https://github.com/AAkhtanin/hedgehog-os/blob/b4aa8b7d39ccf71ec5122e0b02053481171cda9f/docs/showcase/testflix_v11/README.md), [Airline and Supplier](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/two_domain_master_v01/README.md).
+- **Continuing work:** [Landslide Sentinel](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/landslide_sentinel_v01/README.md), [Ephemeral Workspace](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/ephemeral_workspace_v01/README.md), [Wedding and Rigetti](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/wedding_seating_v01/README.md).
+- **Adaptation and authoring:** [Gate 3](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate3_closure_v01/README.md), [Gate 4](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate4_reference_v01/README.md), [Gate 5](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/gate5_reference_v01/README.md), [Authoring Kit](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate5_authoring_kit_v01/START_HERE.md).
+- **Inspection:** [finite reference](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/gate6_reference_v01/README.md), [source reader](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/docs/showcase/radiolaria_os_v01/reader/READ_RADIOLARIA.xml), [original downloads](https://github.com/AAkhtanin/hedgehog-os/releases/tag/radiolaria-os-reference-g6b6f-v01), [source-link index](https://radiolaria.dev/downloads/source-links/).
+- **Application development:** [Radik publication](https://github.com/AAkhtanin/radiolaria-radik), [Radik WIP branch](https://github.com/AAkhtanin/radiolaria-radik/tree/wip/stage08-resume0195-20261109).

@@ -30,7 +30,8 @@
 
 ### Project
 
-- [Source](https://gitlab.com/radiolaria/radiolaria-os)
-- [Release and documents](https://gitlab.com/radiolaria/radiolaria-os/-/releases/radiolaria-os-reference-g6b6f-v01)
+- [Verify Workspace on Linux](https://github.com/AAkhtanin/hedgehog-os/wiki/verify-workspace-linux)
+- [Source](https://github.com/AAkhtanin/hedgehog-os)
+- [Release and documents](https://github.com/AAkhtanin/hedgehog-os/releases/tag/radiolaria-os-reference-g6b6f-v01)
 - [Project website](https://radiolaria.dev/)
-- [Radik application](https://gitlab.com/radiolaria/radik)
+- [Radik application](https://github.com/AAkhtanin/radiolaria-radik)
